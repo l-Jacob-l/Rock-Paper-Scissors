@@ -12,5 +12,8 @@ The classic game against the computer, built in Code.org App Lab (JavaScript) fo
 ## Concepts used
 Global variables, event handlers, nested conditionals, random numbers, and updating the interface from program state.
 
-## Running it
+## Try it live
+**[Play Rock, Paper, Scissors in App Lab](https://studio.code.org/projects/applab/75def73a-e193-464b-ba69-b285e05fd20b)** to use the full game with its images and dropdown.
+
+## Running the code yourself
 `main.js` is the code from the App Lab project. Paste it into a new App Lab project and add the matching images, dropdown, button, and number fields.
