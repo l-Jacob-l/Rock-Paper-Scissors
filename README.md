@@ -2,7 +2,7 @@
 
 The classic game against the computer, built in Code.org App Lab (JavaScript) for AP Computer Science Principles.
 
-**Written:** 2025, for AP CSP (uploaded to GitHub later; see the commit history for the upload date)
+**Written:** 2024, for AP CSP (uploaded to GitHub later; see the commit history for the upload date)
 
 ## What it does
 - The player picks Rock, Paper, or Scissors from a dropdown and the matching image appears.
